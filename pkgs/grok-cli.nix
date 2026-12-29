@@ -6,15 +6,15 @@
 }:
 let
   # Upstream Grok CLI version pinned by this package.
-  version = "1.0.121";
+  version = "1.0.122";
   artifacts = {
     x86_64-linux = {
       url = "https://x.ai/cli/grok-${version}-linux-x86_64";
-      hash = "sha256-tIoDwKYiFQkeIIjqp8S7PXfOVra2UJ0tMI7bk2qDk3Q=";
+      hash = "sha256-oTz3iSVWK/2YUX8nJnXXNfaIG0mDykCGK8id7o+eh/M=";
     };
     aarch64-linux = {
       url = "https://x.ai/cli/grok-${version}-linux-aarch64";
-      hash = "sha256-un1JnQxfrV8dR0dANVPAfxYXVyEzeZoQyEiJbRO+WVs=";
+      hash = "sha256-LFfYmOdLn7RijtaMrhl8jXv3kUFPOz5UG7CC9FQWcpY=";
     };
   };
   artifact =
